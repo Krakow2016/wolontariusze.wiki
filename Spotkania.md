@@ -11,4 +11,6 @@ Dokumentacja i inne informacje związane z projektem będą zamieszczane na tym 
 
 Na następne spotkanie zobowiązałem się przygotować listę małych zadań gotowych do oddelegowania innym wolontariuszom. Przewidziana jest nad nimi dyskusja.
 
+Wielkie dzięki wszystkim za przybycie i do następnego razu :smile: 
+
 -- Stanisław Wasiutyński
