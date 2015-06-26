@@ -14,3 +14,39 @@ Na następne spotkanie zobowiązałem się przygotować listę małych zadań go
 Wielkie dzięki wszystkim za przybycie i do następnego razu :smile: 
 
 -- Stanisław Wasiutyński
+
+
+### 2. Spotkanie (25.06) - 11 osób
+
+Obecność: Kasia, Marzena, Staszek, Piotrek, Łukasz, Mateusz, Tomek, Janek, Przemek, Paweł i ja (Mateusz)
+
+Na drugim spotkaniu pojawiły się nowe osoby. Każdy przedstawił się i powiedział w paru słowach z jakimi technologiami programowania miał do czynienia. Następnie Staszek przedstawił zakres projektu i proponowany podział na zadania projektowe. 
+
+Kasia przybliżyła nam ideę  projektu, którą wraz z zakresem spróbujemy zawszeć w powstającej specyfikacji projektu. Piotr zadeklarował wsparcie w postaci przygotowania specyfikacji bardzo zbliżonej koncepcyjnie do tego co zamierzamy tworzyć. Specyfikacja w postaci szkieletu powinna pojawić się w okolicach 2 tygodni. 
+
+Poruszaliśmy wspólnie jeszcze takie tematy jak baza danych, uprawnienia, bezpieczeństwo oraz kwestie prawne.
+
+Ustaliliśmy tak jak na poprzednim spotkaniu, że komunikacja odnośnie organizacji spotkań będzie się odbywała na Meetup a wymiana uwag projektowych na github w sekcji issues: 
+
+https://github.com/Krakow2016/wolontariusze/issues 
+
+Baza wiedzy + podsumowania spotkań w sekcji wiki:
+
+https://github.com/Krakow2016/wolontariusze/wiki
+
+Ponadto ustaliliśmy, że warsztaty które miały służyć poszerzaniu wiedzy na temat technologii node.js (w której prowadzimy projekt) i miały się odbywać co tydzień, będą transmitowane przez Hangout i nagrywane. Był to pomysł Łukasza by w ten sposób osoby z innych miast mogły włączyć się do projektu oraz by była możliwość oglądnięcia szkolenia w innym dogodnym dla siebie terminie.
+
+Odnośnie prowadzenia projektu padł pomysł aby wykorzystać metodykę Agile. Moglibyśmy wtenczas podzielić zadania (jak zrobił to Staszek) i przydzielić je konkretnym osobom na dany sprint / iterację.
+Pod koniec takiego sprintu moglibyśmy spotkać się na podsumowaniu prac i przekazaniu wiedzy całemu zespołowi projektowemu. Takie spotkania ustaliliśmy wstępnie na raz w miesiącu.
+
+Ja ze swojej strony postaram się koordynować nasz projekt pod kątem organizacyjnym i wspierać Was na płaszczyźnie komunikacji na zewnątrz. Myślę tutaj o organizacji miejsca gdzie moglibyśmy się spotykać na zebraniach, warsztatach itd.
+
+Proszę aby Staszek załączył do tej notatki swój podział projektu na zadania i aby każdy wstępnie przypisał się do jakiegoś punktu. Nie mamy jeszcze specyfikacji ale pomoże nam to określić jakie mamy rozłożenie sił w projekcie.
+
+--------
+
+Na kolejnym spotkaniu będziemy chcieli uzupełnić specyfikację od Piotrka o szczegóły naszego projektu oraz terminy planowanych paczek i zakończenie projektu oraz podzielić się zadaniami.
+
+Myślę, że niebawem ruszą warsztaty, które rozpocznie Staszek lecz każdy może się włączyć w tą inicjatywę by 'uczyć innych'. Pierwsze tematy to będzie zapewne konfiguracja środowiska i uruchomienie prostego programu.
+
+-- Mateusz Machnik
