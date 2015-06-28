@@ -1,6 +1,6 @@
 #Roadmap
 
-**Wersja 1.0** (deadline: początek czerwca 2015)
+**Wersja 1.0** ~~(deadline: początek czerwca 2015)~~
 
 * Publiczne profile wszystkich zarejestrowanych w systemie wolontariuszy.
 * Konta dla administratorów, który mogą logować się i zmieniać dane wolontariuszy.
