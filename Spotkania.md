@@ -1,3 +1,46 @@
+### 3. Spotkanie (07.07) - 7 osób
+
+Obecność: Marzena, przedstawiciel firmy, która piszę aplikację mobilną do komunikacji wolontariuszy, Staszek, Piotrek, Janek, Paweł i ja
+
+Na początku gość specjalny dowiedział się czym każdy z nas się zajmuje, następnie usłyszeliśmy czym zajmuje się na co dzień firma tworząca aplikację mobilną dla wolontariuszy. Firma ta w dużym skrócie tworzy system obsługi event-ów z API dzięki któremu możemy tworzyć własne event-y w oparciu o ich platformę.
+
+Następnie dowiedzieliśmy się, że nasza współpraca z tą firmą nie dokońca jest potrzebna, gdyż firma ta po otrzymaniu danych (maile i loginy), jest w stanie wystartować swoją aplikację. Mogą jednak nas wesprzeć i dołączyć do naszego systemu swoje moduły(tj. komunikacja, zdarzenia)
+
+Piotrek Ż. wykonał road mapę naszego projektu, którą będzie chciał uzupełnić o kwestie przedyskutowane na spotkaniu. Otrzymałem zgodę na publikację tych materiałów w naszym projekcie.
+
+Poniżej lista kwestii poruszonych na spotkaniu oraz elementy jakie powinny się znaleźć w pierwszej wersji systemu:
+
+* dwa typy realizacji zadań: delegowanie zadań do grupy / konkretnego wolontariusza oraz wybieranie zadań z puli przez wolontariuszy
+* hierarchiczna struktura (Komitet → Sekcja → Grupa) – (Wydarzenie → zadania ogólne → podział zadań na profilowane grupy)
+* grupy są tworzone wg 'umiejętności', zatem grupy posiadają konkretne profile tj. tłumaczenie z ang. , medyczni. 
+* sprawdzanie czy zadanie zostało wykonane przez wszystkich, którzy zgłosili swoją chęć działania (koordynator / lider event-u), na tej podstawie przydzielane są punkty wolontariuszom
+* przykład realizacji I: koordynator wystawia zadanie – chętne osoby zapisują się na listę (koordynator musi zaakceptować)
+* przykład realizacji II: koordynator wystawia zadanie – chętne osoby zapisujące się na listę z automatu są dowiązywane do zadania
+* wybór bazy danych (MS SQL – centralna baza danych), nasza baza musi posiadać strukturę przede wszystkich ze względu na moduły sortowania i filtrowania.
+* nie ma powiadomień na maila bo nikt nie będzie wchodził na platformę (jedynie przywrócenie hasła do logowania)
+* kontakt do organizatora (mail, telefon)
+* element grywalizacji „kamyczek dobra” / 10pkt
+* po zakończeniu wydarzenia wolontariusz może napisać swoje odczucia, które pojawią się dla reszty grupy, liderów lub na stronie głównej
+* tłumaczenia strony na języki – przynajmniej angielski
+* należy zacząć budować grafikę (np. symulacja budowy grafiki z kamyczków dobra)
+* projekt struktury obiektów / bazy (baza z profilami do testów już jest w pliku *.csv) ?
+
+I wersja systemu:
+
+* profile – dostępne dla koordynatorów (użytkowników z odpowiednimi uprawnieniami)
+* uprawnienia wolontariusz / lider (koordynator)
+* możliwość logowania maja tylko koordynatorzy sekcji wolontariatu
+* wyświetlanie profilu prywatnego i publicznego
+* integracja danych 
+* wyszukiwarka wolontariuszy - dodatek*
+* stworzenie bazy na Amazonie?
+
+Ze względu na to, iż nadal dzieżko nam dzielić się pracą i brakuje nam wiedzy na temat technologii i programowania w node.js, postanowiliśmy rozpocząć cykl warsztatów w środy o godz. 18:00. Na tych warsztatach będziemy omawiać kwestie związane z projektem (na początku, krótka relacja z tego co udało się zrobi a pod koniec spotkania dyskusja nad tym co dalej) a przede wszystkim będziemy czerpać z obszernej wiedzy Staszka oraz wspólnie budować system. Warsztaty będą nagrywane dla osób, które nie będą w stanie przyjść. Istnieje również możliwość pracy do późnych godzin: 00:00 / 01:00. Od czasu do czasu możemy sobie zrobić taki maraton.
+
+Gorąca prośba o zaznajomienie się z działem wiki oraz issues naszego projektu, gdyż znajdują się tam cenne informacje o tym co już udało się Staszkowi stworzyć oraz jest tam sporo wskazówek odnośnie tego w co każdy z nas mógłby się zaangażować.
+
+-- Mateusz Machnik
+
 
 ### 2. Spotkanie (25.06) - 11 osób
 
