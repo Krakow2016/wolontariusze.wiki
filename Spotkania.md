@@ -1,6 +1,6 @@
 ### 3. Spotkanie (07.07) - 7 osób
 
-Obecność: Marzena, przedstawiciel firmy, która piszę aplikację mobilną do komunikacji wolontariuszy, Staszek, Piotrek, Janek, Paweł i ja
+Obecność: Marzena, Andrzej Targosz (andrzej.targosz@proidea.org.pl) - przedstawiciel firmy Eventory, która piszę aplikację mobilną do komunikacji wolontariuszy, Staszek, Piotrek, Janek, Paweł i ja
 
 Na początku gość specjalny dowiedział się czym każdy z nas się zajmuje, następnie usłyszeliśmy czym zajmuje się na co dzień firma tworząca aplikację mobilną dla wolontariuszy. Firma ta w dużym skrócie tworzy system obsługi event-ów z API dzięki któremu możemy tworzyć własne event-y w oparciu o ich platformę.
 
