@@ -1,3 +1,10 @@
+### 4. Spotkanie (22.07)
+
+Na spotkaniu omówiliśmy strukturę plików w projekcie oraz próbowaliśmy skonfigurować środowisko node.js.
+
+-- Mateusz Machnik
+
+
 ### 3. Spotkanie (07.07) - 7 osób
 
 Obecność: Marzena, Andrzej Targosz (andrzej.targosz@proidea.org.pl) - przedstawiciel firmy Eventory, która piszę aplikację mobilną do komunikacji wolontariuszy, Staszek, Piotrek, Janek, Paweł i ja
