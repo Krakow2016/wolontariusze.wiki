@@ -15,3 +15,5 @@ Przytoczone powyżej strony zawierają wyczerpujące listy najpopularniejszych b
 Oprócz tego polecam:
 
 * https://github.com/getify/You-Dont-Know-JS - Seria książek "You Don't Know JS". Wprowadza w świat współczesnego języka JavaScript od podstaw, ale bez pominięcia szczegółów. Dobra dla kogoś kto chce dogłębnie poznać język.
+
+* http://eloquentjavascript.net/ - Książka.
