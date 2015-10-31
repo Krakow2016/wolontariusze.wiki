@@ -7,12 +7,14 @@
 
 **Wersja 2.0**
 
+* Dokumentacja publicznego API na potrzeby aplikacji mobilnej.
 * Logowanie i edycja swojego profilu dostępna dla wszystkich wolontariuszy w systemie.
 * Możliwość rejestracji nowych wolontariuszy przez formularz na stronie.
-* Integracja z bankiem pracy.
+* Tablica ogłoszeń (bank pracy).
+* Aktywności (rejestracja czasu pracy wolontariuszy).
 
 **Wersja 3.0** (deadline: luty 2016)
 
-* Publiczne API na potrzeby aplikacji mobilnej.
+* Implementacja publicznego API na potrzeby aplikacji mobilnej.
 * Grupy wolontariuszy tworzone przez administratorów, którymi zarządzają opiekunowie grupy.
-* Możliwość wysyłania wiadomości przez administratorów i opiekunów grupy do wolontariuszy.
+* Panel administracyjny dla aplikacji mobilnej (dla opiekunów grup).
