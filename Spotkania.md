@@ -1,9 +1,16 @@
+### 5. Spotkanie (12.11) - 5 osób
+
+Na spotkaniu omówiłem stan obecny aplikacji oraz plan najbliższych spotkań które wszystkie będą miały formę warsztatów. To znaczy, że na każde kolejne spotkanie zabieramy (kto ma) laptopy i wspólnie pracujemy nad serwisem. Oprócz tego pokazałem projekt graficzny strony przygotowany przez Andrzeja Cz. Paweł K. omówił stan prac nad aktywnościami (które, jak ustaliliśmy będą również zadaniami do wykonania). Dzięki wszystkim za obecność!
+
+Ustaliliśmy wstępnie, że kolejne spotkanie odbędzie się za dwa tygodnie w czwartek 26.11. Potwierdzenia możecie spodziewać się na naszej stronie na meetup.com.
+
+-- Stanisław Wasiutyński
+
 ### 4. Spotkanie (22.07)
 
 Na spotkaniu omówiliśmy strukturę plików w projekcie oraz próbowaliśmy skonfigurować środowisko node.js.
 
 -- Mateusz Machnik
-
 
 ### 3. Spotkanie (07.07) - 7 osób
 
