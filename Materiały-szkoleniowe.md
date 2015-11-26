@@ -17,3 +17,9 @@ Oprócz tego polecam:
 * https://github.com/getify/You-Dont-Know-JS - Seria książek "You Don't Know JS". Wprowadza w świat współczesnego języka JavaScript od podstaw, ale bez pominięcia szczegółów. Dobra dla kogoś kto chce dogłębnie poznać język.
 
 * http://eloquentjavascript.net/ - Książka.
+
+## Screencasty
+
+W ramach wprowadzenia do projektu nagrywane są krótkie screencasty, których celem jest wyjaśnienie działania kodu. Można je obejrzeć na stronie: https://www.youtube.com/playlist?list=PLMaqHy3WwPSqiZH2579QdpGZXTh3OmLix.
+
+Pomysły na kolejne nagrania mile widziane!
