@@ -1,3 +1,11 @@
+### 6. Spotkanie (26.11) - 6 osób
+
+Na spotkaniu omówiłem stan obecny aplikacji, rozmawialiśmy też o projekcie graficznym Andrzeja oraz instalowaliśmy aplikację na laptopach osób, które je przyniosły. Wstępnie podzieliliśmy się na 2 grupy: front-end (odpowiedzialny: Andrzej) i back-end (odpowiedzialny: ja). Dzięki wszystkim za obecność!
+
+W tym roku czeka nas jeszcze jedno spotkanie. Zapisz się do grupy Krakow2016 na meetup.com aby dostawać notyfikacje odnośnie kolejnych terminów!
+
+-- Stanisław Wasiutyński
+
 ### 5. Spotkanie (12.11) - 5 osób
 
 Na spotkaniu omówiłem stan obecny aplikacji oraz plan najbliższych spotkań które wszystkie będą miały formę warsztatów. To znaczy, że na każde kolejne spotkanie zabieramy (kto ma) laptopy i wspólnie pracujemy nad serwisem. Oprócz tego pokazałem projekt graficzny strony przygotowany przez Andrzeja Cz. Paweł K. omówił stan prac nad aktywnościami (które, jak ustaliliśmy będą również zadaniami do wykonania). Dzięki wszystkim za obecność!
