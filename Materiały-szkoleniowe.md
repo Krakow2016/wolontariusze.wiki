@@ -18,6 +18,10 @@ Oprócz tego polecam:
 
 * http://eloquentjavascript.net/ - Książka.
 
+Tutorial bodowy projektu:
+
+* http://jacksoncmorgan.com/blog/fluxiblemaster
+
 ## Screencasty
 
 W ramach wprowadzenia do projektu nagrywane są krótkie screencasty, których celem jest wyjaśnienie działania kodu. Można je obejrzeć na stronie: https://www.youtube.com/playlist?list=PLMaqHy3WwPSqiZH2579QdpGZXTh3OmLix.
