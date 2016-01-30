@@ -1,3 +1,16 @@
+### spotkanie (28.01) - 7 osób- w tym 4 programistów
+
+Omówiony został obecny stan prac do aplikacji-co każdy już zrobił: w tym wersja dla Eventory,blisko ukończenia jest API dla Aktywności (Staszek) i kody-do skończenia do 4 lutego( Staszek i Paweł, Andrzej skończył szablon HTML.
+Obecnie jest problem z integracją Instagrama. Przeniesione na później tworzenie map bazy noclegowej.
+Ustalono, że w celu sprawnego, systematycznego i w terminach prowadzenia spraw, na github będzie coś w rodzaju harmonogramu prac, można będzie dodawać komentarze itp..Tydzień pracy liczymy od czwartku do środy.
+Staszek omówił warsztatowo kwestie problemowe.
+Ustalono zadania do wykonania na ten tydzień (m.in.połączenie szablonu HTML z silnikiem, ukończenie kodów do Aktywności, Avatara ze zdjęciem), żeby w czwartek tj. 4.02 gotowe było Wydanie 1.0 (https://github.com/Krakow2016/wolontariusze/milestones) 
+W czwartek 04.02.2016 kolejne spotkanie o godz.18.00
+
+pozdrawiam!
+
+-- Iwona Jeleń
+
 ### 6. Spotkanie (26.11) - 6 osób
 
 Na spotkaniu omówiłem stan obecny aplikacji, rozmawialiśmy też o projekcie graficznym Andrzeja oraz instalowaliśmy aplikację na laptopach osób, które je przyniosły. Wstępnie podzieliliśmy się na 2 grupy: front-end (odpowiedzialny: Andrzej) i back-end (odpowiedzialny: ja). Dzięki wszystkim za obecność!
