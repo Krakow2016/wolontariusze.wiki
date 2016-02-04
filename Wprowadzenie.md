@@ -1,7 +1,7 @@
 # Czym jest Góra Dobra?
 
 Światowe Dni Młodzieży Kraków 2016 to wydarzenie o olbrzymiej skali, na które przybędzie ponad 2 mln pielgrzymów oraz ok. 25 tysięcy wolontariuszy.  Aby sprawnie nimi zarządzać, niezbędne są narzędzia wspierające koordynatorów i samych wolontariuszy. 
-Góra Dobra to serwis internetowy będący narzędziem komunikacji, wspomagania i kierowania tą pracą. Dostępne byłoby dla wszystkich zarejestrowanych osób,  które zarejestrują się jako wolontariusze ŚDM i podpiszą umowę o wolontariacie. Będzie spełniać następujące funkcje:
+Góra Dobra to serwis internetowy będący narzędziem komunikacji, wspomagania i kierowania tą pracą. Dostępny będzie dla wszystkich zarejestrowanych osób,  które zarejestrują się jako wolontariusze ŚDM i podpiszą umowę o wolontariacie. Będzie spełniać następujące funkcje:
 
 1. **Funkcja koordynacyjna** - umożliwi sprawne i szybkie dotarcie do interesujących nas wolontariuszy oraz umieszczanie ogłoszeń w formie zadań do wykonania, czyli jest to narzędzie do zarządzania zasobami ludzkimi i zadaniami, jakie wolontariuszom będą przekazywane przez koordynatorów i team liderów, podziału obowiązków i skorelowania działań.
 
