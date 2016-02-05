@@ -1,4 +1,19 @@
-### spotkanie (28.01) - 7 osób- w tym 4 programistów
+
+
+### 8. spotkanie (04.02.) -8 osób
+Na spotkaniu zostały poruszone przez Staszka przede wszystkim sprawy dot. Wydania 1.0. gdyż jest opóźnienie. Gotowe są kody do aktywności, API, w aktywnościach brak jest strony gdzie wyświetlają się wszystkie aktywności. Do Wydania 1.0 brakuje.in. zdjęcia profilowego (Staszek przejmuje po Przemku), zaproszeń do dołączania do serwisu. Jest szansa, że w poniedziałek będzie już wszystko to gotowe. Andrzej również do poniedziałku skończy widok zadania. Staszek przekazał info dot. etap prac w Eventory-zrobiona implementacja logowania, rozpoczęto teraz przygotowanie wersji na Androida i iOS.
+Podsumowano gotowy opis projektu, który posłuży do zachęcenia i przedstawienia chętnym do pracy nad serwisem i aplikacją.
+Oprócz tego z grafiki zostały wykonane widok profilu, logowania, wstępna wersja mobilna. 
+Zaprezentowany został  wygląd i działanie aktywności na serwisie GD.
+Ustalone zostały zadania na ten tydzień ( m.in.programiści:dokończenie prac do 1.0; strona główna, strona logowania, strona ustawień w HTML, komponenty do tegoż HTML,, lista koordynatorów do testowania serwisu).
+W czwartek 11 lutego kolejne spotkanie o godz. 18.00.
+
+Pozdrawiam wszystkich i zapraszam na czwartkowe spotkanie :-)
+-- Iwona Jeleń
+
+
+
+### 7. spotkanie (28.01) - 7 osób- w tym 4 programistów
 
 Omówiony został obecny stan prac do aplikacji-co każdy już zrobił: w tym wersja dla Eventory,blisko ukończenia jest API dla Aktywności (Staszek) i kody-do skończenia do 4 lutego( Staszek i Paweł, Andrzej skończył szablon HTML.
 Obecnie jest problem z integracją Instagrama. Przeniesione na później tworzenie map bazy noclegowej.
