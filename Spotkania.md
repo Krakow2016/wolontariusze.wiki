@@ -9,6 +9,7 @@ Ustalone zostały zadania na ten tydzień (m.in.dokończenie prac do 1.0; strona
 W czwartek 11 lutego kolejne spotkanie o godz. 18.00.
 
 Pozdrawiam wszystkich i zapraszam na czwartkowe spotkanie :-)
+
 -- Iwona Jeleń
 
 
