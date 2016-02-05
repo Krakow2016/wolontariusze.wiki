@@ -5,7 +5,7 @@ Na spotkaniu zostały poruszone przez Staszka przede wszystkim sprawy dot. Wydan
 Podsumowano gotowy opis projektu Czym jest Góra Dobra, który posłuży do zachęcenia i przedstawienia chętnym do pracy nad serwisem i aplikacją.
 Oprócz tego z grafiki zostały wykonane widok profilu, logowania, wstępna wersja mobilna. 
 Zaprezentowany został  wygląd i działanie aktywności na serwisie GD.
-Ustalone zostały zadania na ten tydzień ( m.in.programiści:dokończenie prac do 1.0; strona główna, strona logowania, strona ustawień w HTML, komponenty do tegoż HTML,, lista koordynatorów do testowania serwisu).
+Ustalone zostały zadania na ten tydzień (m.in.dokończenie prac do 1.0; strona główna, strona logowania, strona ustawień w HTML, komponenty do tegoż HTML; lista koordynatorów do testowania serwisu).
 W czwartek 11 lutego kolejne spotkanie o godz. 18.00.
 
 Pozdrawiam wszystkich i zapraszam na czwartkowe spotkanie :-)
