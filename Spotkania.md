@@ -2,7 +2,7 @@
 
 ### 8. spotkanie (04.02.) -8 osób
 Na spotkaniu zostały poruszone przez Staszka przede wszystkim sprawy dot. Wydania 1.0. gdyż jest opóźnienie. Gotowe są kody do aktywności, API, w aktywnościach brak jest strony gdzie wyświetlają się wszystkie aktywności. Do Wydania 1.0 brakuje.in. zdjęcia profilowego (Staszek przejmuje po Przemku), zaproszeń do dołączania do serwisu. Jest szansa, że w poniedziałek będzie już wszystko to gotowe. Andrzej również do poniedziałku skończy widok zadania. Staszek przekazał info dot. etap prac w Eventory-zrobiona implementacja logowania, rozpoczęto teraz przygotowanie wersji na Androida i iOS.
-Podsumowano gotowy opis projektu, który posłuży do zachęcenia i przedstawienia chętnym do pracy nad serwisem i aplikacją.
+Podsumowano gotowy opis projektu Czym jest Góra Dobra, który posłuży do zachęcenia i przedstawienia chętnym do pracy nad serwisem i aplikacją.
 Oprócz tego z grafiki zostały wykonane widok profilu, logowania, wstępna wersja mobilna. 
 Zaprezentowany został  wygląd i działanie aktywności na serwisie GD.
 Ustalone zostały zadania na ten tydzień ( m.in.programiści:dokończenie prac do 1.0; strona główna, strona logowania, strona ustawień w HTML, komponenty do tegoż HTML,, lista koordynatorów do testowania serwisu).
