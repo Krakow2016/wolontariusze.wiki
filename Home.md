@@ -40,4 +40,4 @@ Kontakt:
 goradobra2016@gmail.com
 
 Iwona Jeleń
-Koordynator projektu
+-- Koordynator projektu
