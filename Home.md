@@ -29,15 +29,16 @@ Aplikację przygotowuje krakowska firma [Eventory](https://eventory.cc/). Aktual
 
 Tworząc Górę Dobra pragniemy pokazać, że małymi krokami można tworzyć wielkie rzeczy.
 W książce “Zasada bambusowego krzewu” K.Lodi przytacza opowieść o trzech murarzach:
-“Człowiek przechodzący obok trzech pracujących razem murarzy pyta, co robią.
-- Układam cegły, pod 20 $ za godzinę - odpowiada pierwszy murarz.
-- Buduję mur - mówi drugi.
-- Wznoszę katedrę, w której kiedyś moja córka będzie brała ślub.“
+
+> Człowiek przechodzący obok trzech pracujących razem murarzy pyta, co robią.  
+> \- Układam cegły, pod 20 $ za godzinę - odpowiada pierwszy murarz.  
+> \- Buduję mur - mówi drugi.  
+> \- Wznoszę katedrę, w której kiedyś moja córka będzie brała ślub.
 
 Zbuduj z nami tę katedrę - zbuduj Górę Dobra!
 
-Kontakt: 
+Kontakt:  
 goradobra2016@gmail.com
 
-Iwona Jeleń
+Iwona Jeleń  
 -- Koordynator projektu
