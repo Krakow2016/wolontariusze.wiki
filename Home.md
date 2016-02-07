@@ -36,4 +36,8 @@ W książce “Zasada bambusowego krzewu” K.Lodi przytacza opowieść o trzech
 
 Zbuduj z nami tę katedrę - zbuduj Górę Dobra!
 
-Kontakt: Iwona
+Kontakt: 
+goradobra2016@gmail.com
+
+Iwona Jeleń
+Koordynator projektu
