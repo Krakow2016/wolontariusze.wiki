@@ -4,6 +4,6 @@
 
 *2. Iwona Jeleń -  Koordynator Projektu "Góra Dobra"
 
-*3. Stanisław Wasiutyński  -  Główny Programista -_ technologie_
+*3. Stanisław Wasiutyński  -  Główny Programista - _technologie_
 
 *4. Andrzej Czarnecki - Główny Grafik - _strona wizualna_
