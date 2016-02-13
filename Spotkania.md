@@ -25,7 +25,7 @@ Najbardziej kluczowe dla Wydania są:
 
 **Kolejne spotkanie w czwartek 18 lutego o godz.18.00  (ul.Kanonicza 14 oczywiście  )**
 
-Przypominam również, ze obecnie mamy następujące kanały, za pośrednictwem których możesz skontaktować się z nami i dołączyć do projektu:
+Przypominam również, że obecnie mamy następujące kanały, za pośrednictwem których możesz skontaktować się z nami i dołączyć do projektu:
 
 *1. guthub –https://github.com/Krakow2016
 tu jesteś 
