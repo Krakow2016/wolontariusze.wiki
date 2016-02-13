@@ -8,13 +8,13 @@ Omówione zostały wszystkie zagadnienia (issues) do 2.0 oraz zagrożenia związ
 
 Plan pracy do Wydania 2.0 wygląda następująco:
 
-1. Wyszukiwarka wolontariusza- (publiczna) TERMIN 18 LUTEGO
+#1. Wyszukiwarka wolontariusza- (publiczna) TERMIN 18 LUTEGO
 
-2. Obsługa błędów- TERMIN 18 LUTEGO
+#2. Obsługa błędów- TERMIN 18 LUTEGO
 
-3. Integracja z Instagram -TERMIN 18 LUTEGO-MAX DO 25 LUTEGO- jego jest to jedno z ryzyk( zagrożeni) dla ciągłości prac do 2.0
+#3. Integracja z Instagram -TERMIN 18 LUTEGO-MAX DO 25 LUTEGO- jego jest to jedno z ryzyk( zagrożeni) dla ciągłości prac do 2.0
 
-4. Wysyłanie maili do wolontariuszy po aktualizacji-tu do przemyślenia –>najbardziej optymalne rozwiązania
+#4. Wysyłanie maili do wolontariuszy po aktualizacji-tu do przemyślenia –>najbardziej optymalne rozwiązania
 
 Najbardziej kluczowe dla Wydania są:
 
