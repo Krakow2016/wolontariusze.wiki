@@ -18,17 +18,21 @@ Plan pracy do Wydania 2.0 wygląda następująco:
 
 Najbardziej kluczowe dla Wydania są:
 
-5. Strona z zadaniami –TERMIN DO 25 LUTEGO
+ #5. Strona z zadaniami –TERMIN DO 25 LUTEGO
 
-6. Wyświetlanie kilku ost. Aktywności na str.wolontariusza-TERMIN DO 25 LUTEGO
+ #6. Wyświetlanie kilku ost. Aktywności na str.wolontariusza-TERMIN DO 25 LUTEGO
 
 Kolejne spotkanie w czwartek 18 lutego o godz.18.00  (ul.Kanonicza 14 oczywiście  )
 
 Przypominam również, ze obecnie mamy następujące kanały, za pośrednictwem których możesz skontaktować się z nami i dołączyć do projektu:
+
 1. guthub –https://github.com/Krakow2016
 tu jesteś 
+
 2. Meetup-  http://www.meetup.com/Krakow2016/  
+
 tu są podawane wszystkie bieżące ogłoszenia o terminach spotkań
+
 3. e-mail: goradobra2016@gmail.com
 
 Pozdrawiam i zapraszam wszystkich zainteresowanych w czwartek
