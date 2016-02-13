@@ -1,3 +1,35 @@
+### 9. spotkanie (11.02.2016)- 5 osób
+Staszek zaprezentował, jak działa wydanie 1.0, zostało ono szczegółowo omówione., a następnie przeszliśmy do omówienia kolejnego wielkiego kroku, a tak właściwie to kamienia milowego , jakim jest Wydanie 2.0. 
+Przypomniał również, jakie zadania mają spełniać kolejne Wydania i tak:
+Wydanie 1.0 -funkcja koordynująca- to mamy gotowe, i rozpoczynamy testy
+Wydanie 2.0-funkcja społecznościowa-termin ukończenia to 25 lutego br.
+Wersja 3.0- funkcja promocyjna-planowanie ukończyć 31 marca br.
+Omówione zostały wszystkie zagadnienia (issues) do 2.0 oraz zagrożenia związane z pracami nad nim. Zostały ustalone -co jest bardzo ważne, terminy kolejnych zadań-są umieszczone przy każdym zadaniu Wydania 2.0.
+
+Plan pracy do Wydania 2.0 wygląda następująco:
+1. Wyszukiwarka wolontariusza- (publiczna) TERMIN 18 LUTEGO
+2. Obsługa błędów- TERMIN 18 LUTEGO
+3. Integracja z Instagram -TERMIN 18 LUTEGO-MAX DO 25 LUTEGO- jego jest to jedno z ryzyk( zagrożeni) dla ciągłości prac do 2.0
+4. Wysyłanie maili do wolontariuszy po aktualizacji-tu do przemyślenia –>najbardziej optymalne rozwiązania
+Najbardziej kluczowe dla Wydania są:
+5. Strona z zadaniami –TERMIN DO 25 LUTEGO
+6. Wyświetlanie kilku ost. Aktywności na str.wolontariusza-TERMIN DO 25 LUTEGO
+
+Kolejne spotkanie w czwartek 18 lutego o godz.18.00  (ul.Kanonicza 14 oczywiście  )
+
+Przypominam również, ze obecnie mamy następujące kanały, za pośrednictwem których możesz skontaktować się z nami i dołączyć do projektu:
+1. guthub –https://github.com/Krakow2016
+tu jesteś 
+2. Meetup-  http://www.meetup.com/Krakow2016/  
+tu są podawane wszystkie bieżące ogłoszenia o terminach spotkań
+3. e-mail: goradobra2016@gmail.com
+
+Pozdrawiam i zapraszam wszystkich zainteresowanych w czwartek
+
+--Iwona Jeleń
+
+
+
 
 
 ### 8. spotkanie (04.02.) -8 osób
