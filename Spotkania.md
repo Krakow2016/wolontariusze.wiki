@@ -6,7 +6,7 @@ Wydanie 2.0-funkcja społecznościowa-termin ukończenia to 25 lutego br.
 Wersja 3.0- funkcja promocyjna-planowanie ukończyć 31 marca br.
 Omówione zostały wszystkie zagadnienia (issues) do 2.0 oraz zagrożenia związane z pracami nad nim. Zostały ustalone -co jest bardzo ważne, terminy kolejnych zadań-są umieszczone przy każdym zadaniu Wydania 2.0.
 
-Plan pracy do Wydania 2.0 wygląda następująco:
+**Plan pracy do Wydania 2.0 wygląda następująco:**
 
 *1. Wyszukiwarka wolontariusza- (publiczna) TERMIN 18 LUTEGO
 
@@ -21,6 +21,7 @@ Najbardziej kluczowe dla Wydania są:
  *5. Strona z zadaniami –TERMIN DO 25 LUTEGO
 
  *6. Wyświetlanie kilku ost. Aktywności na str.wolontariusza-TERMIN DO 25 LUTEGO
+
 
 Kolejne spotkanie w czwartek 18 lutego o godz.18.00  (ul.Kanonicza 14 oczywiście  )
 
