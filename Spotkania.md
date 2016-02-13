@@ -26,14 +26,13 @@ Kolejne spotkanie w czwartek 18 lutego o godz.18.00  (ul.Kanonicza 14 oczywiści
 
 Przypominam również, ze obecnie mamy następujące kanały, za pośrednictwem których możesz skontaktować się z nami i dołączyć do projektu:
 
-1. guthub –https://github.com/Krakow2016
+*1. guthub –https://github.com/Krakow2016
 tu jesteś 
 
-2. Meetup-  http://www.meetup.com/Krakow2016/  
-
+*2. Meetup-  http://www.meetup.com/Krakow2016/  
 tu są podawane wszystkie bieżące ogłoszenia o terminach spotkań
 
-3. e-mail: goradobra2016@gmail.com
+*3. e-mail: goradobra2016@gmail.com
 
 Pozdrawiam i zapraszam wszystkich zainteresowanych w czwartek
 
