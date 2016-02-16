@@ -1,3 +1,9 @@
+UWAGA! Ważna wiadomość- wyjątkowo w tym tygodniu przeniesione spotkanie z czwartku na środę tj. na 17 lutego godz. 18.00 ul. Kanonicza 14.
+
+Zapraszamy serdecznie!
+
+Iwona Jeleń
+
 ### 9. spotkanie (11.02.2016)- 5 osób
 Staszek zaprezentował, jak działa wydanie 1.0, zostało ono szczegółowo omówione., a następnie przeszliśmy do omówienia kolejnego wielkiego kroku, a tak właściwie to kamienia milowego , jakim jest Wydanie 2.0. 
 Przypomniał również, jakie zadania mają spełniać kolejne Wydania i tak:
