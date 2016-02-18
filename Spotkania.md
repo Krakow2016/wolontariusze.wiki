@@ -1,3 +1,17 @@
+### 10. Spotkanie (17.02.2016) -7 osób
+
+Omówiony został stan  wykonanych prac do 2.0 . Jest już m.in. wyszukiwarka wolontariuszy oraz lepsza obsługa błędów logowania .Również prace nad aplikacją mobilną idą bez przeszkód i opóźnień. Zostały omówione kwestie problemowe dot. portalu (błąd odświeżania stron) i zabezpieczeń dla administratorów oraz niezbędne poprawki związane z m.in. aktywnościami, Bankiem pracy i grafikami. Ustalono zadania do wykonania na następny tydzień.
+
+Kolejne spotkanie w czwartek 25 lutego o godz.18.00
+
+Zapraszamy serdecznie!
+
+--Iwona Jeleń
+
+
+
+
+
 UWAGA! Ważna wiadomość- wyjątkowo w tym tygodniu przeniesione spotkanie z czwartku na środę tj. na 17 lutego godz. 18.00 ul. Kanonicza 14.
 
 Zapraszamy serdecznie!
