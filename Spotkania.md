@@ -1,4 +1,27 @@
-### 10. Spotkanie (17.02.2016) -7 osób
+**### 11. spotkanie (25.02.) -8 osób**
+Omówiony został i przedstawiony zakres prac, jaki został wykonany do 2.0. M.in. jest już format języków, poprawki błędu odświeżania stron. Działa Instagram (choć jeszcze nie jest skończone)  i mapy Open Street Map.Grafik KO SDM 2016 przedstawiła konkretne uwagi do grafiki portalu:
+Uwagi do grafiki:
+1. kolorowe logo ŚDM i jako pierwsze a po nim nazwa Góra Dobra
+2. zmienić czcionkę z niebieskiej na czarną, bo za dużo "niebieskości"
+3. więcej światła między paskami narzędzi 
+4. wyrównanie paska narzędzi do lewej
+5. usunąć logo SDM z kamyczka
+6. połączyć fonty 
+7. zmienić czcionkę na lżejszą dla oka 
+8. Można cześć czcionek zrobić na żółto,będzie fajnie współgrało.
+ 
+Został poruszony szeroko temat promocji portalu i ruszają pierwsze konkretne działania.
+Mamy nadzieje, ze do czwartku będzie gotowa wersja 2.0. 
+
+Kolejne spotkanie – czwartek- 3 marca  godz. 18.00
+
+Gorąco zapraszamy!
+
+---Iwona Jeleń
+
+
+
+###10. Spotkanie (17.02.2016) -7 osób
 
 Omówiony został stan  wykonanych prac do 2.0 . Jest już m.in. wyszukiwarka wolontariuszy oraz lepsza obsługa błędów logowania .Również prace nad aplikacją mobilną idą bez przeszkód i opóźnień. Zostały omówione kwestie problemowe dot. portalu (błąd odświeżania stron) i zabezpieczeń dla administratorów oraz niezbędne poprawki związane z m.in. aktywnościami, Bankiem pracy i grafikami. Ustalono zadania do wykonania na następny tydzień.
 
