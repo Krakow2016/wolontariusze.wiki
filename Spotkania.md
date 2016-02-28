@@ -1,4 +1,6 @@
-**### 11. spotkanie (25.02.) -8 osób**
+**11. spotkanie (25.02.) -8 osób**
+
+
 Omówiony został i przedstawiony zakres prac, jaki został wykonany do 2.0. M.in. jest już format języków, poprawki błędu odświeżania stron. Działa Instagram (choć jeszcze nie jest skończone)  i mapy Open Street Map.Grafik KO SDM 2016 przedstawiła konkretne uwagi do grafiki portalu:
 Uwagi do grafiki:
 1. kolorowe logo ŚDM i jako pierwsze a po nim nazwa Góra Dobra
