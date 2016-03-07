@@ -4,11 +4,11 @@ Na spotkaniu został przedstawiony szkic jak będzie wglądała strona gówna G�
 Zostały rozdzielone zadania grafików na czas nieobecności Andrzeja. 
 Najważniejsze to:
 
-1.strona gówna Banku Pracy-Natalia
+ 1. strona gówna Banku Pracy-Natalia
 
-2. skrypt zamazywania danych osobowych-Janek
+ 2. skrypt zamazywania danych osobowych-Janek
 
-3. zrobienie wykresu z językami –Janek
+ 3. zrobienie wykresu z językami –Janek
 
 i połączenie Banku i Języków z back-endem ( Janek)
 
