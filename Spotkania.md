@@ -1,3 +1,24 @@
+**12. Spotkanie (03.03.2016)-7 osób**
+
+Na spotkaniu został przedstawiony szkic jak będzie wglądała strona gówna Góry Dobra. Ze względu na  to, że czekamy na dokumenty prawne-które wstrzymują pracę oraz to, że główny grafik nie zdążył z wszystkim zadaniami jakie muszą być do zakończenia wydania 2.0 ustalone zostało, że soboty 5 marca będzie wersja „okrojona” 2.0,natomiast do następnej niedzieli tj. 14 marca powstanie wersja 2.1.
+Zostały rozdzielone zadania grafików na czas nieobecności Andrzeja. 
+Najważniejsze to:
+1.strona gówna Banku Pracy-Natalia
+2. skrypt zamazywania danych osobowych-Janek
+3. zrobienie wykresu z językami –Janek
+i połączenie Banku i Języków z back-endem ( Janek)
+
+Ustalone, co ma być na sobotnim przedstawieniu/szkoleniu dla Kluczowych-w ramach pierwszych zadań promocji. Staszek przedstawił rozwiązania co do powiadomień mailowych w zadaniach.
+
+Kolejne spotkanie w czwartek 10 marca o godz. 18.00 
+
+zapraszamy serdecznie!
+
+---Iwona Jeleń
+
+
+
+
 **11. spotkanie (25.02.) -8 osób**
 
 
