@@ -1,3 +1,22 @@
+**13. Spotkanie (10.03.2016) - 4 osoby ( + Martin i Fatima przez 1.część spotkania)**
+
+Spotkanie skupiło się na dwóch tematach. Martin i Fatima- nasi graficy, przedstawili nam stronę główną portalu wraz z  wizją i motywami dlaczego. ( WOW!) 
+
+Drugi temat to -omówiony został stan  wykonanych prac do 2.1, a przede wszystkim przekazane prace na czas nieobecności Staszka. 
+
+Dobrą wiadomością jest to, że prace nad aplikacją mobilną idą bez przeszkód i opóźnień. Ustalono zadania do wykonania na następny tydzień.
+
+Kolejne spotkanie wyjątkowo w środę 23 marca o godz.18.00 (Wielka Środa)
+
+Zapraszamy serdecznie!
+
+--Iwona Jeleń
+
+
+
+
+
+
 **12. Spotkanie (03.03.2016)-7 osób**
 
 Na spotkaniu został przedstawiony szkic jak będzie wglądała strona gówna Góry Dobra. Ze względu na  to, że czekamy na dokumenty prawne-które wstrzymują pracę oraz to, że główny grafik nie zdążył z wszystkim zadaniami jakie muszą być do zakończenia wydania 2.0 ustalone zostało, że soboty 5 marca będzie wersja „okrojona” 2.0,natomiast do następnej niedzieli tj. 14 marca powstanie wersja 2.1.
