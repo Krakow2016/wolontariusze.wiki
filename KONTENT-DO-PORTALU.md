@@ -19,8 +19,7 @@ Nie zwlekaj ani chwili dłużej i zostań już dziś Wolontariuszem ŚDM Kraków
 
 https://drive.google.com/file/d/0B4H57UWoicF-RGtBczVTNWtsaFk/view?usp=sharing
 
--KOMUNIKAT PRZY LOGOWANIU
-https://drive.google.com/file/d/0B4H57UWoicF-NlR6QzIyLUVEejQ/view?usp=sharing
+
 
 
 
