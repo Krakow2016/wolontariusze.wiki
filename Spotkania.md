@@ -1,3 +1,13 @@
+**14. Spotkanie (23.03.2016) 8 osób + gość specjalny **
+
+Spotkanie skupiło się przede wszystkim na objaśnieniach dla naszego gościa Pana dr Jerzego Kołodzieja, który starał się przede wszystkim nas ukierunkować na to, w jaki sposób Góra ma odpowiadać na potrzeby osób, które będą z niej korzystać, czyli koordynatorów i wolontariuszy. Mamy zakończone Wydanie 2. A zatem ustalone zostały zadania do Wydania 3.0 w tym implementacja strony głównej.
+
+Kolejne spotkanie 31 marca o godz. 18.00.
+
+Zapraszamy!
+
+
+
 **13. Spotkanie (10.03.2016) - 4 osoby ( + Martin i Fatima przez 1.część spotkania)**
 
 Spotkanie skupiło się na dwóch tematach. Martin i Fatima- nasi graficy, przedstawili nam stronę główną portalu wraz z  wizją i motywami dlaczego. ( WOW!) 
