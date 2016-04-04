@@ -2,6 +2,8 @@
 
 Spotkanie skupiło się przede wszystkim na objaśnieniach dla naszego gościa Pana dr Jerzego Kołodzieja, który starał się przede wszystkim nas ukierunkować na to, w jaki sposób Góra ma odpowiadać na potrzeby osób, które będą z niej korzystać, czyli koordynatorów i wolontariuszy. Mamy zakończone Wydanie 2. A zatem ustalone zostały zadania do Wydania 3.0 w tym implementacja strony głównej.
 
+W ramach testowania banku pracy od dzisiaj spotkania i wszystkie aktualizacje ich dotyczące będą umieszczane jako zadania w banku pracy na Górze Dobra.
+
 Kolejne spotkanie 31 marca o godz. 18.00.
 
 Zapraszamy!
