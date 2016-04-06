@@ -1,3 +1,35 @@
+**15. Spotkanie (31.03.2016) - 8 osób**
+
+Z ważnych rzeczy ustalonych na spotkaniu:
+
+1. udał się uzgodnić kwestie sporne, a wskazane przez p. Jerzego w banku pracy, czyli:
+
+- czas wygaśnięcia zadania zmieniamy i będzie jako koniec zgłoszeń do zadania.
+
+- przy prezentacjach dla koordynatorów podkreślamy, że wraz z założeniem zadania to on ponosi pełną odpowiedzialność, aby to zadanie było wykonane
+
+-przy zadaniach ujednolicamy koordynatorów i administratorów na koordynatorów
+
+- zadania wykonane będą w archiwum oznaczane flagą oraz nie robimy opcji zadani nie wykonanych jako wygasających i trafiających w próżnię
+
+2. Języki – będzie zaimplementowane później 
+
+3. w ramach działań promujących Górę:
+
+- Na rekolekcjach dla Kluczowych ( 1-3 kwietnia) w sobotę zrobiliśmy prezentację Góry wraz z sesją zdjęciową. 
+
+- w piątek 8 kwietnia od 15.30 do 17.30 będzie prezentacja Góry z sesją zdjęciową dla koordynatorów z Komitetu.
+
+4. ustalone, ze Górę w j. ang. robimy póżniej-po zrobieniu całej w j.pol.
+
+Kolejne spotkanie w czwartek 07.04.2016 o godz. 18.00
+
+Serdecznie zapraszamy
+
+--Iwona Jeleń
+
+
+
 **14. Spotkanie (23.03.2016) 8 osób + gość specjalny**
 
 Spotkanie skupiło się przede wszystkim na objaśnieniach dla naszego gościa Pana dr Jerzego Kołodzieja, który starał się przede wszystkim nas ukierunkować na to, w jaki sposób Góra ma odpowiadać na potrzeby osób, które będą z niej korzystać, czyli koordynatorów i wolontariuszy. Mamy zakończone Wydanie 2. A zatem ustalone zostały zadania do Wydania 3.0 w tym implementacja strony głównej.
