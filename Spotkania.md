@@ -1,3 +1,24 @@
+**16. Spotkanie (07.04.2016) - 7 osób**
+
+I. Podsumowaliśmy naszą sobotnią prezentację Góry dla Kluczowych w Kalwarii wraz z sesją zdjęciową dla wszystkich Kluczowych oraz prapremierą strony głównej.
+Z ankiet m.in. wynika w duże mierze ludzie chcą, aby był tutoral, jak korzystać i tworzyć zadania w Banku.
+
+II. Omówiliśmy aktualny stan prac nad wydaniem 3.0 i ustalone zostały zadania na następny tydzień w tym m.in. Bank Pracy do poprawy lista zadań ( Natalia i Mateusz przedstawią propozycje jak mogłoby to czytelnie i interesująco wyglądać)na rozwijane listy, a całość, żeby było widać będzie na scroll-u.
+
+III. promocja Góry-tu Marta-odpowiedzialna za promocję - powiedziała nam o pomysłach jakie Jej grupa wymyśliła. Z tego chcemy wykorzystać cześć także na studniówce.
+
+Kolejne spotkanie czwartek 14 kwietnia godz. 18.00
+
+Serdecznie zapraszamy!
+
+--Iwona Jeleń
+
+
+
+
+
+
+
 **15. Spotkanie (31.03.2016) - 8 osób**
 
 Z ważnych rzeczy ustalonych na spotkaniu:
