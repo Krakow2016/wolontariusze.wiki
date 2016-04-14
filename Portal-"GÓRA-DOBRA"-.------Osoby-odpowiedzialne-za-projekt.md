@@ -7,3 +7,5 @@
 *3. Stanisław Wasiutyński  -  Główny Programista - _technologie_
 
 *4. Andrzej Czarnecki - Główny Grafik - _strona wizualna_
+
+*5. Jan Jaracz - Frontend, instagram
